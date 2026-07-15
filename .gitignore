@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+build/
+Pods/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+DerivedData/
+*.xcuserstate
+*.sh
+AppDelegate_FIX.swift
+Podfile
+Podfile.lock
+*.xcworkspace
+.swiftpm/
+Vendor/
+Package.resolved
